@@ -3,12 +3,12 @@
     <channel>
         <title>Glass</title>
         <item>
-            <title>1.0</title>
-            <pubDate>Sat, 19 Dec 2026 17:05:28 -0700</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <title>1.1</title>
+            <pubDate>Wed, 23 Dec 2026 19:45:33 -0700</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/OfffWhiteDesign/Glass/releases/download/V1.0/Glass.dmg" length="5376512" type="application/octet-stream" sparkle:edSignature="nzpuNVaU4BbJwHqeyVkulfYKi6x+wSo3i5v36sGMtcICd65w6L9csUaem32f091XCM76EY/4gvl42rloCeqmCg=="/>
+            <enclosure url="https://github.com/OfffWhiteDesign/Glass/releases/download/V1.1/Glass.dmg" length="5504975" type="application/octet-stream" sparkle:edSignature="Dris+zueDm14Rd6d3wiVf8K/MAtQUnLcYhWlOy4R+tC6ANDThgc7+nquWX0E28UjWdv77F1X2hrKF0YHco3YDw=="/>
         </item>
     </channel>
 </rss>
